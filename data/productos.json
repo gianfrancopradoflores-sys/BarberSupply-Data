@@ -1,0 +1,769 @@
+[
+  {
+    "id": "BS-101",
+    "nombre": "Máquina Clipper",
+    "marca": "ProCut",
+    "categoria": "Cortadoras",
+    "precio": 250,
+    "precioAnterior": 290,
+    "imagen": "producto_maquina_clipper",
+    "descripcion": "Cortadora inalámbrica con motor rotativo para degradados y cortes de precisión. Su batería aguanta toda la jornada de la barbería.",
+    "caracteristicas": [
+      "Motor rotativo de 7 200 RPM",
+      "Batería de 4 horas",
+      "6 peines guía incluidos",
+      "Garantía de 1 año"
+    ],
+    "calificacion": 4.9,
+    "resenas": 214,
+    "vendidos": 520,
+    "stock": 18
+  },
+  {
+    "id": "BS-102",
+    "nombre": "Trimmer de detalle",
+    "marca": "ProCut",
+    "categoria": "Cortadoras",
+    "precio": 180,
+    "precioAnterior": null,
+    "imagen": "producto_maquina_clipper",
+    "descripcion": "Patillera de cuchilla en T para contornos, barba y diseños. Ligera y silenciosa.",
+    "caracteristicas": [
+      "Cuchilla en T de acero",
+      "Carga rápida USB-C",
+      "Ideal para contornos y barba"
+    ],
+    "calificacion": 4.7,
+    "resenas": 96,
+    "vendidos": 310,
+    "stock": 25
+  },
+  {
+    "id": "BS-103",
+    "nombre": "Shaver de acabado",
+    "marca": "ProCut",
+    "categoria": "Cortadoras",
+    "precio": 210,
+    "precioAnterior": null,
+    "imagen": "producto_maquina_clipper",
+    "descripcion": "Afeitadora de lámina doble para un acabado al ras en fades y cabezas rapadas.",
+    "caracteristicas": [
+      "Lámina doble hipoalergénica",
+      "Uso en seco",
+      "Autonomía de 90 minutos"
+    ],
+    "calificacion": 4.6,
+    "resenas": 58,
+    "vendidos": 140,
+    "stock": 25
+  },
+  {
+    "id": "BS-201",
+    "nombre": "Silla hidráulica clásica",
+    "marca": "BarberPro",
+    "categoria": "Sillas de barbería",
+    "precio": 1890,
+    "precioAnterior": 2190,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Silla de barbería con base hidráulica y giro de 360°. Tapiz de cuero sintético fácil de limpiar.",
+    "caracteristicas": [
+      "Base hidráulica con giro 360°",
+      "Respaldo reclinable",
+      "Reposacabezas ajustable",
+      "Soporta hasta 150 kg"
+    ],
+    "calificacion": 4.8,
+    "resenas": 41,
+    "vendidos": 95,
+    "stock": 6
+  },
+  {
+    "id": "BS-202",
+    "nombre": "Silla reclinable premium",
+    "marca": "BarberPro",
+    "categoria": "Sillas de barbería",
+    "precio": 2650,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Modelo premium con reclinado total para afeitado clásico con toalla caliente.",
+    "caracteristicas": [
+      "Reclinado de 160°",
+      "Apoyapiés cromado",
+      "Costuras reforzadas"
+    ],
+    "calificacion": 4.9,
+    "resenas": 22,
+    "vendidos": 48,
+    "stock": 4
+  },
+  {
+    "id": "BS-301",
+    "nombre": "Espejo redondo LED",
+    "marca": "Lumen",
+    "categoria": "Espejos",
+    "precio": 420,
+    "precioAnterior": null,
+    "imagen": "categoria_espejos",
+    "descripcion": "Espejo de 80 cm con aro de luz LED regulable, ideal para la estación de corte.",
+    "caracteristicas": [
+      "Diámetro de 80 cm",
+      "Luz cálida y fría",
+      "Interruptor táctil"
+    ],
+    "calificacion": 4.7,
+    "resenas": 37,
+    "vendidos": 120,
+    "stock": 25
+  },
+  {
+    "id": "BS-302",
+    "nombre": "Espejo de estación doble",
+    "marca": "Lumen",
+    "categoria": "Espejos",
+    "precio": 560,
+    "precioAnterior": null,
+    "imagen": "categoria_espejos",
+    "descripcion": "Espejo rectangular para dos puestos, con marco negro mate.",
+    "caracteristicas": [
+      "160 × 90 cm",
+      "Marco de aluminio negro",
+      "Incluye anclajes"
+    ],
+    "calificacion": 4.5,
+    "resenas": 14,
+    "vendidos": 60,
+    "stock": 25
+  },
+  {
+    "id": "BS-401",
+    "nombre": "Aro de luz LED 18 pulgadas",
+    "marca": "Lumen",
+    "categoria": "Iluminación",
+    "precio": 150,
+    "precioAnterior": null,
+    "imagen": "categoria_espejos",
+    "descripcion": "Aro de luz para fotos de tus cortes y para iluminar la estación.",
+    "caracteristicas": [
+      "3 tonos de luz",
+      "Trípode de 2 m",
+      "Soporte para celular"
+    ],
+    "calificacion": 4.6,
+    "resenas": 88,
+    "vendidos": 260,
+    "stock": 25
+  },
+  {
+    "id": "BS-402",
+    "nombre": "Lámpara de estación",
+    "marca": "Lumen",
+    "categoria": "Iluminación",
+    "precio": 210,
+    "precioAnterior": null,
+    "imagen": "categoria_espejos",
+    "descripcion": "Lámpara de pared con brazo articulado y luz blanca sin sombras.",
+    "caracteristicas": [
+      "Brazo articulado",
+      "Luz de 5 000 K",
+      "Bajo consumo"
+    ],
+    "calificacion": 4.4,
+    "resenas": 19,
+    "vendidos": 70,
+    "stock": 25
+  },
+  {
+    "id": "BS-501",
+    "nombre": "Mueble de recepción",
+    "marca": "Studio",
+    "categoria": "Recepción",
+    "precio": 1200,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Counter de recepción en melamina negra con cajonera y espacio para caja.",
+    "caracteristicas": [
+      "120 × 100 cm",
+      "Cajonera con llave",
+      "Repisa para productos"
+    ],
+    "calificacion": 4.5,
+    "resenas": 9,
+    "vendidos": 30,
+    "stock": 3
+  },
+  {
+    "id": "BS-502",
+    "nombre": "Sofá de espera",
+    "marca": "Studio",
+    "categoria": "Recepción",
+    "precio": 980,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Sofá de tres cuerpos en cuero sintético para la sala de espera.",
+    "caracteristicas": [
+      "3 cuerpos",
+      "Patas de metal",
+      "Fácil de limpiar"
+    ],
+    "calificacion": 4.6,
+    "resenas": 12,
+    "vendidos": 35,
+    "stock": 5
+  },
+  {
+    "id": "BS-601",
+    "nombre": "Peine profesional",
+    "marca": "BS Pro",
+    "categoria": "Herramientas",
+    "precio": 25,
+    "precioAnterior": null,
+    "imagen": "producto_peine_profesional",
+    "descripcion": "Peine de carbono antiestático con dientes finos y gruesos, resistente al calor.",
+    "caracteristicas": [
+      "Fibra de carbono",
+      "Antiestático",
+      "Resiste hasta 200 °C"
+    ],
+    "calificacion": 4.8,
+    "resenas": 175,
+    "vendidos": 450,
+    "stock": 120
+  },
+  {
+    "id": "BS-602",
+    "nombre": "Tijera de corte 6 pulgadas",
+    "marca": "BS Pro",
+    "categoria": "Herramientas",
+    "precio": 120,
+    "precioAnterior": 140,
+    "imagen": "categoria_herramientas",
+    "descripcion": "Tijera de acero japonés con filo navaja para corte en seco y en mojado.",
+    "caracteristicas": [
+      "Acero japonés 440C",
+      "Tornillo de tensión",
+      "Estuche incluido"
+    ],
+    "calificacion": 4.7,
+    "resenas": 63,
+    "vendidos": 190,
+    "stock": 25
+  },
+  {
+    "id": "BS-603",
+    "nombre": "Navaja barbera",
+    "marca": "BS Pro",
+    "categoria": "Herramientas",
+    "precio": 65,
+    "precioAnterior": null,
+    "imagen": "categoria_herramientas",
+    "descripcion": "Navaja de cambio de hoja para perfilado y afeitado clásico.",
+    "caracteristicas": [
+      "Mango de acero",
+      "Hojas intercambiables",
+      "Incluye 10 hojas"
+    ],
+    "calificacion": 4.6,
+    "resenas": 47,
+    "vendidos": 160,
+    "stock": 25
+  },
+  {
+    "id": "BS-701",
+    "nombre": "Capa de corte impermeable",
+    "marca": "Capa Fina",
+    "categoria": "Capas y textiles",
+    "precio": 35,
+    "precioAnterior": null,
+    "imagen": "categoria_capas_textiles",
+    "descripcion": "Capa ligera e impermeable con cierre de broches ajustable.",
+    "caracteristicas": [
+      "Tela impermeable",
+      "Cierre de broches",
+      "Lavable a máquina"
+    ],
+    "calificacion": 4.5,
+    "resenas": 52,
+    "vendidos": 230,
+    "stock": 60
+  },
+  {
+    "id": "BS-702",
+    "nombre": "Toallas de algodón x 12",
+    "marca": "Capa Fina",
+    "categoria": "Capas y textiles",
+    "precio": 60,
+    "precioAnterior": null,
+    "imagen": "categoria_capas_textiles",
+    "descripcion": "Paquete de 12 toallas negras de algodón que no se decoloran.",
+    "caracteristicas": [
+      "100 % algodón",
+      "40 × 70 cm",
+      "Color negro firme"
+    ],
+    "calificacion": 4.4,
+    "resenas": 31,
+    "vendidos": 150,
+    "stock": 25
+  },
+  {
+    "id": "BS-801",
+    "nombre": "Kit emprendedor básico",
+    "marca": "BarberSupply",
+    "categoria": "Kits para emprender",
+    "precio": 890,
+    "precioAnterior": 1020,
+    "imagen": "categoria_herramientas",
+    "descripcion": "Todo lo esencial para empezar a cortar: máquina, trimmer, tijera, peines y capa.",
+    "caracteristicas": [
+      "Máquina Clipper + Trimmer",
+      "Tijera 6 pulgadas y navaja",
+      "2 peines y 1 capa",
+      "Ahorra S/ 130"
+    ],
+    "calificacion": 4.8,
+    "resenas": 27,
+    "vendidos": 85,
+    "stock": 10
+  },
+  {
+    "id": "BS-802",
+    "nombre": "Kit barbería completa",
+    "marca": "BarberSupply",
+    "categoria": "Kits para emprender",
+    "precio": 4500,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Equipa una estación completa: silla, espejo LED, herramientas y esterilizador.",
+    "caracteristicas": [
+      "Silla hidráulica clásica",
+      "Espejo redondo LED",
+      "Kit de herramientas",
+      "Esterilizador UV"
+    ],
+    "calificacion": 4.9,
+    "resenas": 11,
+    "vendidos": 20,
+    "stock": 2
+  },
+  {
+    "id": "BS-901",
+    "nombre": "Esterilizador UV",
+    "marca": "SteriMax",
+    "categoria": "Esterilización",
+    "precio": 320,
+    "precioAnterior": null,
+    "imagen": "categoria_esterilizacion",
+    "descripcion": "Gabinete con luz ultravioleta para desinfectar peines, tijeras y navajas.",
+    "caracteristicas": [
+      "Luz UV-C",
+      "Temporizador de 15 minutos",
+      "2 bandejas"
+    ],
+    "calificacion": 4.7,
+    "resenas": 34,
+    "vendidos": 110,
+    "stock": 25
+  },
+  {
+    "id": "BS-902",
+    "nombre": "Desinfectante de herramientas 1 L",
+    "marca": "SteriMax",
+    "categoria": "Esterilización",
+    "precio": 30,
+    "precioAnterior": null,
+    "imagen": "categoria_esterilizacion",
+    "descripcion": "Solución desinfectante para cuchillas y herramientas, sin corrosión.",
+    "caracteristicas": [
+      "Botella de 1 litro",
+      "Elimina el 99,9 % de bacterias",
+      "No corrosivo"
+    ],
+    "calificacion": 4.6,
+    "resenas": 70,
+    "vendidos": 280,
+    "stock": 80
+  },
+  {
+    "id": "BS-111",
+    "nombre": "Pomada Matte",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 45,
+    "precioAnterior": null,
+    "imagen": "producto_pomada_matte",
+    "descripcion": "Pomada de fijación media y acabado mate. Se lava fácil y no deja residuos.",
+    "caracteristicas": [
+      "Fijación media",
+      "Acabado mate",
+      "Base de agua",
+      "100 g"
+    ],
+    "calificacion": 4.9,
+    "resenas": 260,
+    "vendidos": 610,
+    "stock": 150
+  },
+  {
+    "id": "BS-112",
+    "nombre": "Aceite para barba",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 40,
+    "precioAnterior": null,
+    "imagen": "producto_aceite_barba",
+    "descripcion": "Aceite con argán y jojoba que suaviza la barba y calma la piel.",
+    "caracteristicas": [
+      "Argán y jojoba",
+      "Aroma a madera",
+      "Frasco de 30 ml con gotero"
+    ],
+    "calificacion": 4.8,
+    "resenas": 190,
+    "vendidos": 480,
+    "stock": 90
+  },
+  {
+    "id": "BS-113",
+    "nombre": "Cera de fijación fuerte",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 38,
+    "precioAnterior": null,
+    "imagen": "producto_pomada_matte",
+    "descripcion": "Cera de fijación alta y brillo natural para peinados clásicos.",
+    "caracteristicas": [
+      "Fijación alta",
+      "Brillo natural",
+      "100 g"
+    ],
+    "calificacion": 4.5,
+    "resenas": 44,
+    "vendidos": 170,
+    "stock": 25
+  },
+  {
+    "id": "BS-114",
+    "nombre": "Bálsamo para barba",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 42,
+    "precioAnterior": null,
+    "imagen": "producto_aceite_barba",
+    "descripcion": "Bálsamo que peina, hidrata y da forma a la barba durante el día.",
+    "caracteristicas": [
+      "Manteca de karité",
+      "Fijación ligera",
+      "60 g"
+    ],
+    "calificacion": 4.6,
+    "resenas": 38,
+    "vendidos": 130,
+    "stock": 25
+  },
+  {
+    "id": "BS-104",
+    "nombre": "Máquina Clipper inalámbrica Pro",
+    "marca": "AndisPro",
+    "categoria": "Cortadoras",
+    "precio": 340,
+    "precioAnterior": 390,
+    "imagen": "producto_maquina_clipper",
+    "descripcion": "Cortadora inalámbrica de alto rendimiento para uso continuo en barberías profesionales.",
+    "caracteristicas": [
+      "Motor de alto torque",
+      "Batería de litio",
+      "Cuchilla ajustable",
+      "Incluye peines guía"
+    ],
+    "calificacion": 4.8,
+    "resenas": 72,
+    "vendidos": 185,
+    "stock": 14
+  },
+  {
+    "id": "BS-105",
+    "nombre": "Trimmer inalámbrico Skeleton",
+    "marca": "AndisPro",
+    "categoria": "Cortadoras",
+    "precio": 295,
+    "precioAnterior": null,
+    "imagen": "producto_maquina_clipper",
+    "descripcion": "Patillera de diseño abierto que facilita la visibilidad durante el perfilado y los detalles.",
+    "caracteristicas": [
+      "Cuchilla expuesta en T",
+      "Carcasa metálica",
+      "Carga USB-C"
+    ],
+    "calificacion": 4.7,
+    "resenas": 49,
+    "vendidos": 130,
+    "stock": 17
+  },
+  {
+    "id": "BS-203",
+    "nombre": "Silla hidráulica vintage",
+    "marca": "Royal Barber",
+    "categoria": "Sillas de barbería",
+    "precio": 2250,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Silla de estilo clásico con acabados cromados y asiento acolchado para jornadas prolongadas.",
+    "caracteristicas": [
+      "Bomba hidráulica reforzada",
+      "Base cromada",
+      "Respaldo reclinable"
+    ],
+    "calificacion": 4.7,
+    "resenas": 18,
+    "vendidos": 39,
+    "stock": 5
+  },
+  {
+    "id": "BS-204",
+    "nombre": "Reposapiés cromado",
+    "marca": "Royal Barber",
+    "categoria": "Sillas de barbería",
+    "precio": 185,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Reposapiés independiente con estructura metálica estable para complementar la estación de trabajo.",
+    "caracteristicas": [
+      "Acabado cromado",
+      "Base antideslizante",
+      "Fácil limpieza"
+    ],
+    "calificacion": 4.5,
+    "resenas": 16,
+    "vendidos": 52,
+    "stock": 12
+  },
+  {
+    "id": "BS-303",
+    "nombre": "Espejo rectangular con marco LED",
+    "marca": "Lumen",
+    "categoria": "Espejos",
+    "precio": 690,
+    "precioAnterior": 750,
+    "imagen": "categoria_espejos",
+    "descripcion": "Espejo amplio con iluminación perimetral para mejorar la visibilidad en la estación.",
+    "caracteristicas": [
+      "Marco LED integrado",
+      "Luz regulable",
+      "Montaje mural"
+    ],
+    "calificacion": 4.8,
+    "resenas": 25,
+    "vendidos": 66,
+    "stock": 8
+  },
+  {
+    "id": "BS-403",
+    "nombre": "Panel LED para estación",
+    "marca": "Lumen",
+    "categoria": "Iluminación",
+    "precio": 230,
+    "precioAnterior": null,
+    "imagen": "categoria_espejos",
+    "descripcion": "Panel de iluminación uniforme para reducir sombras durante cortes y trabajos de detalle.",
+    "caracteristicas": [
+      "Luz blanca neutra",
+      "Bajo consumo",
+      "Soporte orientable"
+    ],
+    "calificacion": 4.6,
+    "resenas": 21,
+    "vendidos": 83,
+    "stock": 20
+  },
+  {
+    "id": "BS-503",
+    "nombre": "Carrito auxiliar de barbero",
+    "marca": "Studio",
+    "categoria": "Recepción",
+    "precio": 260,
+    "precioAnterior": null,
+    "imagen": "hero_silla_barberia",
+    "descripcion": "Carrito móvil para organizar herramientas y productos junto a la estación de trabajo.",
+    "caracteristicas": [
+      "Tres bandejas",
+      "Ruedas giratorias",
+      "Estructura metálica"
+    ],
+    "calificacion": 4.7,
+    "resenas": 33,
+    "vendidos": 105,
+    "stock": 16
+  },
+  {
+    "id": "BS-604",
+    "nombre": "Cepillo fade de cerdas suaves",
+    "marca": "BS Pro",
+    "categoria": "Herramientas",
+    "precio": 18,
+    "precioAnterior": null,
+    "imagen": "categoria_herramientas",
+    "descripcion": "Cepillo compacto para retirar cabello durante degradados y trabajos de precisión.",
+    "caracteristicas": [
+      "Cerdas suaves",
+      "Mango ergonómico",
+      "Tamaño compacto"
+    ],
+    "calificacion": 4.6,
+    "resenas": 84,
+    "vendidos": 290,
+    "stock": 100
+  },
+  {
+    "id": "BS-605",
+    "nombre": "Set de peines de barbería x 6",
+    "marca": "BS Pro",
+    "categoria": "Herramientas",
+    "precio": 48,
+    "precioAnterior": null,
+    "imagen": "producto_peine_profesional",
+    "descripcion": "Juego de peines de distintos tamaños para cortes, secciones y acabados.",
+    "caracteristicas": [
+      "6 peines incluidos",
+      "Material resistente",
+      "Varios tamaños"
+    ],
+    "calificacion": 4.8,
+    "resenas": 57,
+    "vendidos": 210,
+    "stock": 65
+  },
+  {
+    "id": "BS-703",
+    "nombre": "Delantal profesional de barbero",
+    "marca": "Capa Fina",
+    "categoria": "Capas y textiles",
+    "precio": 55,
+    "precioAnterior": null,
+    "imagen": "categoria_capas_textiles",
+    "descripcion": "Delantal ligero con bolsillos para guardar herramientas de uso frecuente.",
+    "caracteristicas": [
+      "Tela resistente",
+      "Bolsillos frontales",
+      "Correas ajustables"
+    ],
+    "calificacion": 4.5,
+    "resenas": 29,
+    "vendidos": 98,
+    "stock": 30
+  },
+  {
+    "id": "BS-704",
+    "nombre": "Cuello desechable para barbería x 5 rollos",
+    "marca": "Capa Fina",
+    "categoria": "Capas y textiles",
+    "precio": 32,
+    "precioAnterior": null,
+    "imagen": "categoria_capas_textiles",
+    "descripcion": "Bandas de papel higiénicas para colocar alrededor del cuello antes de usar la capa.",
+    "caracteristicas": [
+      "5 rollos",
+      "Papel flexible",
+      "Uso individual"
+    ],
+    "calificacion": 4.4,
+    "resenas": 42,
+    "vendidos": 175,
+    "stock": 75
+  },
+  {
+    "id": "BS-803",
+    "nombre": "Kit de herramientas para fades",
+    "marca": "BarberSupply",
+    "categoria": "Kits para emprender",
+    "precio": 165,
+    "precioAnterior": null,
+    "imagen": "categoria_herramientas",
+    "descripcion": "Conjunto básico de herramientas para realizar degradados y acabados precisos.",
+    "caracteristicas": [
+      "Peine fade",
+      "Cepillo de limpieza",
+      "Peine de carbono",
+      "Estuche organizador"
+    ],
+    "calificacion": 4.7,
+    "resenas": 19,
+    "vendidos": 61,
+    "stock": 18
+  },
+  {
+    "id": "BS-903",
+    "nombre": "Gabinete esterilizador compacto",
+    "marca": "SteriMax",
+    "categoria": "Esterilización",
+    "precio": 245,
+    "precioAnterior": null,
+    "imagen": "categoria_esterilizacion",
+    "descripcion": "Gabinete compacto para organizar herramientas dentro de una estación de barbería.",
+    "caracteristicas": [
+      "Diseño compacto",
+      "Bandeja extraíble",
+      "Indicador de funcionamiento"
+    ],
+    "calificacion": 4.5,
+    "resenas": 15,
+    "vendidos": 44,
+    "stock": 9
+  },
+  {
+    "id": "BS-904",
+    "nombre": "Concentrado limpiador de herramientas 500 ml",
+    "marca": "SteriMax",
+    "categoria": "Esterilización",
+    "precio": 24,
+    "precioAnterior": null,
+    "imagen": "categoria_esterilizacion",
+    "descripcion": "Limpiador concentrado para el mantenimiento habitual de herramientas de barbería.",
+    "caracteristicas": [
+      "Envase de 500 ml",
+      "Fácil dosificación",
+      "Para herramientas lavables"
+    ],
+    "calificacion": 4.6,
+    "resenas": 38,
+    "vendidos": 142,
+    "stock": 55
+  },
+  {
+    "id": "BS-115",
+    "nombre": "Polvo texturizador volumen 20 g",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 52,
+    "precioAnterior": null,
+    "imagen": "producto_pomada_matte",
+    "descripcion": "Polvo de acabado para aportar textura y volumen al cabello sin apelmazarlo.",
+    "caracteristicas": [
+      "Acabado natural",
+      "Aporta volumen",
+      "Envase de 20 g"
+    ],
+    "calificacion": 4.8,
+    "resenas": 91,
+    "vendidos": 240,
+    "stock": 48
+  },
+  {
+    "id": "BS-116",
+    "nombre": "Shampoo para barba 250 ml",
+    "marca": "Matte Co.",
+    "categoria": "Cuidado y styling",
+    "precio": 46,
+    "precioAnterior": null,
+    "imagen": "producto_aceite_barba",
+    "descripcion": "Shampoo de limpieza diaria formulado para el cuidado de la barba.",
+    "caracteristicas": [
+      "Envase de 250 ml",
+      "Limpieza suave",
+      "Uso frecuente"
+    ],
+    "calificacion": 4.6,
+    "resenas": 35,
+    "vendidos": 118,
+    "stock": 40
+  }
+]
